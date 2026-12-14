@@ -36,6 +36,7 @@ It exists because the work is worth showing, and because shipping in public is m
 | [Command Center Tui](./surfaces/command-center-tui.md) | Go TUI (tview) | unknown |
 | [Email Triage Tui](./surfaces/email-triage-tui.md) | Go TUI (tview) | unknown |
 | [Fitness Tui](./surfaces/fitness-tui.md) | Go TUI (tview) | unknown |
+| [Fleet_console](./surfaces/fleet_console.md) | Go TUI (tview) | unknown |
 | [Gtd Repl](./surfaces/gtd-repl.md) | Go TUI (tview) | unknown |
 | [Gtd Tui](./surfaces/gtd-tui.md) | Go TUI (tview) | unknown |
 | [Job_applications_liveview](./surfaces/job_applications_liveview.md) | Phoenix LiveView |  |
