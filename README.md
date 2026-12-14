@@ -46,6 +46,7 @@ It exists because the work is worth showing, and because shipping in public is m
 | [Sre Tui](./surfaces/sre-tui.md) | Go TUI (tview) | unknown |
 | [Terrain Tui](./surfaces/terrain-tui.md) | Go TUI (tview) | unknown |
 | [The Hearth Tui](./surfaces/the-hearth-tui.md) | Go TUI (tview) | unknown |
+| [Wife Care Tui](./surfaces/wife-care-tui.md) | Go TUI (tview) | unknown |
 | [Wrong Turns Tui](./surfaces/wrong-turns-tui.md) | Go TUI (tview) | unknown |
 
 ---
